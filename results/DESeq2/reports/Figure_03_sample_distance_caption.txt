@@ -1,0 +1,1 @@
+Figure 3. Euclidean distances between samples based on variance-stabilized gene expression. Smaller values indicate more similar expression profiles; larger values indicate greater dissimilarity. Distances are descriptive and should be interpreted together with PCA and sample metadata.

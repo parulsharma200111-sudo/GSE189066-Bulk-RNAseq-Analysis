@@ -1,0 +1,1 @@
+Figure 4. DESeq2 mean-dispersion relationship. Black points represent gene-wise dispersion estimates, the red curve represents the fitted dispersion trend, and blue points represent final moderated dispersion estimates used for inference. This plot is used to inspect the fitted negative-binomial dispersion model.

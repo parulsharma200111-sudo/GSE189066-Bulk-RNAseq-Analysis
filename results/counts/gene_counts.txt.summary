@@ -1,0 +1,15 @@
+Status	results/alignment/SRR17063347.sorted.bam	results/alignment/SRR17063348.sorted.bam	results/alignment/SRR17063349.sorted.bam	results/alignment/SRR17063350.sorted.bam	results/alignment/SRR17063351.sorted.bam	results/alignment/SRR17063352.sorted.bam
+Assigned	21844714	24118328	23271035	20820892	22474047	24742636
+Unassigned_Unmapped	436770	469186	479232	542571	665113	605863
+Unassigned_Read_Type	0	0	0	0	0	0
+Unassigned_Singleton	0	0	0	0	0	0
+Unassigned_MappingQuality	0	0	0	0	0	0
+Unassigned_Chimera	0	0	0	0	0	0
+Unassigned_FragmentLength	0	0	0	0	0	0
+Unassigned_Duplicate	0	0	0	0	0	0
+Unassigned_MultiMapping	5851087	5550040	7021044	10078038	12119185	15619382
+Unassigned_Secondary	0	0	0	0	0	0
+Unassigned_NonSplit	0	0	0	0	0	0
+Unassigned_NoFeatures	700759	690767	779493	605978	572189	639679
+Unassigned_Overlapping_Length	0	0	0	0	0	0
+Unassigned_Ambiguity	2152071	2359322	2272518	1917954	2154643	2285839

@@ -1,0 +1,20 @@
+GSE189066 differential expression validation summary
+Analysis contrast: NASH versus Normal
+Design: ~condition
+Samples: 6
+Normal replicates: 3
+NASH replicates: 3
+Genes in DESeq2 object: 15174
+Genes with adjusted p-values: 15174
+FDR threshold: 0.05
+Significant genes: 6811
+Upregulated in NASH: 3273
+Downregulated in NASH: 3538
+Genes missing GTF symbols: 29
+
+Interpretation note:
+Positive shrunken log2 fold change indicates higher expression in NASH.
+Negative shrunken log2 fold change indicates lower expression in NASH.
+Significance is defined by adjusted p-value < 0.05; no fold-change cutoff was applied.
+This analysis does not correct for unrecorded batch, age or sex effects.
+The sample metadata available for this project did not contain these covariates.

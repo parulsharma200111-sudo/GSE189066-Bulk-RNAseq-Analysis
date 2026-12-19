@@ -1,0 +1,47 @@
+# Raw sequencing data
+data/raw/
+data/sra/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+
+# Reference genome and indexes
+reference/
+
+# Alignment files
+results/alignment/
+*.bam
+*.bai
+*.sam
+*.cram
+
+# Large intermediate files
+results/counts/gene_counts.txt
+results/DESeq2/dds_object.rds
+*.rds
+*.tar.gz
+
+# Detailed FastQC files (MultiQC report will be retained)
+results/fastqc/
+results/multiqc/multiqc_data/
+
+# R session files
+.RData
+.Rhistory
+
+# Logs and temporary files
+*.log
+log.txt
+logs/
+*.tmp
+
+# Python cache
+__pycache__/
+
+# Backup script
+results/DESeq2/scripts/functional_enrichment_backup.R
+
+# Accidental empty file
+0]

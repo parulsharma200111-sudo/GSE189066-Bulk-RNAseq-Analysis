@@ -1,0 +1,54 @@
+^SAMPLE = GSM5694172
+!Sample_title = N1014C-1
+!Sample_geo_accession = GSM5694172
+!Sample_source_name_ch1 = Liver
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = tissue: liver
+!Sample_characteristics_ch1 = disease state: NASH
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN23489819
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13252185
+^SAMPLE = GSM5694173
+!Sample_title = N1014C-3
+!Sample_geo_accession = GSM5694173
+!Sample_source_name_ch1 = Liver
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = tissue: liver
+!Sample_characteristics_ch1 = disease state: NASH
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN23489818
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13252186
+^SAMPLE = GSM5694174
+!Sample_title = N1014C-4
+!Sample_geo_accession = GSM5694174
+!Sample_source_name_ch1 = Liver
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = tissue: liver
+!Sample_characteristics_ch1 = disease state: NASH
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN23489817
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13252187
+^SAMPLE = GSM5694175
+!Sample_title = N1014M-2
+!Sample_geo_accession = GSM5694175
+!Sample_source_name_ch1 = Liver
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = tissue: liver
+!Sample_characteristics_ch1 = disease state: Normal
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN23489816
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13252188
+^SAMPLE = GSM5694176
+!Sample_title = N1014M-3
+!Sample_geo_accession = GSM5694176
+!Sample_source_name_ch1 = Liver
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = tissue: liver
+!Sample_characteristics_ch1 = disease state: Normal
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN23489815
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13252189
+^SAMPLE = GSM5694177
+!Sample_title = N1014M-4
+!Sample_geo_accession = GSM5694177
+!Sample_source_name_ch1 = Liver
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = tissue: liver
+!Sample_characteristics_ch1 = disease state: Normal
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN23489814
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13252190

@@ -1,0 +1,1 @@
+Figure 2. Pairwise Pearson correlations between samples, calculated from variance-stabilized gene-level expression values. Values are printed in each cell; darker blue indicates stronger positive correlation. The plot is intended to assess sample-level similarity and potential outliers.
