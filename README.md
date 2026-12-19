@@ -66,6 +66,5 @@ Positive log2 fold change represents higher expression in NASH relative to Norma
 FastQC, MultiQC, HISAT2, SAMtools, featureCounts, R, and DESeq2.
 
 ## Data Availability and Reproducibility
-
-Raw FASTQ files, reference genome files, and large intermediate BAM files are not included due to storage requirements. The repository contains metadata, analysis scripts, processed count data, result tables, reports, and figures.
+The repository contains metadata, analysis scripts, processed count data, result tables, reports, and figures.
 
