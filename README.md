@@ -69,6 +69,3 @@ FastQC, MultiQC, HISAT2, SAMtools, featureCounts, R, and DESeq2.
 
 Raw FASTQ files, reference genome files, and large intermediate BAM files are not included due to storage requirements. The repository contains metadata, analysis scripts, processed count data, result tables, reports, and figures.
 
-## Limitations
-
-The analysis includes only three biological replicates per condition. Potential covariates such as age, sex, and batch were not included in the reported design. Results should therefore be interpreted with these limitations in mind. Enrichment results indicate statistical associations and do not independently establish pathway activation or causality.
